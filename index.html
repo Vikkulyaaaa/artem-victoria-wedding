@@ -68,6 +68,18 @@
       transition: opacity 1s ease, visibility 1s ease;
 isolation: isolate;
     }
+    .opening::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image:
+    radial-gradient(circle, rgba(195,167,125,0.65) 1px, transparent 1.5px),
+    radial-gradient(circle, rgba(195,167,125,0.4) 1px, transparent 1.5px);
+  background-size: 75px 75px, 110px 110px;
+  background-position: 0 0, 35px 45px;
+  z-index: -1;
+  pointer-events: none;
+}
 
     .opening.hidden {
       opacity: 0;
