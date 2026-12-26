@@ -653,7 +653,19 @@ isolation: isolate;
     flex: 0 0 100px !important;
   }
 }
-        
+
+    @media (max-width: 600px) {
+  .countdown {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    max-width: 320px;
+    margin: 30px auto 0;
+  }
+
+  .count-item {
+    padding: 20px 8px;
+  }
+}
 </style>
 </head>
   
