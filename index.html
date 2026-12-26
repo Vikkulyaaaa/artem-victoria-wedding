@@ -419,22 +419,32 @@
       transform: translateY(-3px);
     }
 
-    footer {
-      background: var(--cream);
-      color: var(--burgundy);
-      text-align: center;
-      padding: 55px 20px;
-    }
+footer {
+  background: var(--burgundy);
+  color: var(--cream);
+  text-align: center;
+  padding: 75px 20px;
+  position: relative;
+}
 
-    footer h2 {
-      font-size: 42px;
-    }
+footer h2 {
+  font-size: clamp(42px, 8vw, 65px);
+  color: var(--cream);
+  margin-bottom: 12px;
+}
 
-    footer p {
-      font-size: 10px;
-      letter-spacing: 3px;
-      margin-top: 12px;
-    }
+footer p {
+  font-size: 11px;
+  letter-spacing: 4px;
+  margin-top: 15px;
+  color: var(--blue);
+}
+
+footer .footer-ornament {
+  color: var(--gold);
+  font-size: 30px;
+  margin-bottom: 15px;
+}
 
     .fade-in {
       opacity: 0;
