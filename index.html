@@ -419,48 +419,42 @@
       transform: translateY(-3px);
     }
 
-footer {
-  background: var(--burgundy);
-  color: var(--cream);
+.wedding-footer {
+  display: block !important;
+  width: 100% !important;
+  min-height: 250px;
+  background-color: #702D42 !important;
+  background-image: none !important;
+  color: #F4EFE8 !important;
   text-align: center;
   padding: 75px 20px;
   position: relative;
 }
 
-footer h2 {
+.wedding-footer h2 {
   font-size: clamp(42px, 8vw, 65px);
-  color: var(--cream);
+  color: #F4EFE8 !important;
   margin-bottom: 12px;
 }
 
-footer p {
+.wedding-footer p {
   font-size: 11px;
   letter-spacing: 4px;
   margin-top: 15px;
-  color: var(--blue);
-}
-    @media (max-width: 600px) {
-  footer {
-    background: #702D42 !important;
-    color: #F4EFE8 !important;
-    padding: 75px 20px !important;
-  }
-
-  footer h2 {
-    color: #F4EFE8 !important;
-  }
-
-  footer p {
-    color: #A9C6D9 !important;
-  }
+  color: #A9C6D9 !important;
 }
 
-footer .footer-ornament {
-  color: var(--gold);
+.wedding-footer .footer-ornament {
+  color: #C3A77D !important;
   font-size: 30px;
   margin-bottom: 15px;
 }
 
+.wedding-footer .footer-heart {
+  color: #C3A77D;
+  font-size: 25px;
+  margin-top: 20px;
+}
     .fade-in {
       opacity: 0;
       transform: translateY(25px);
@@ -782,12 +776,13 @@ footer .footer-ornament {
 
   </main>
 
-  <!-- Завершение -->
-  <footer>
-    <h2>Артём & Виктория</h2>
-    <p>С ЛЮБОВЬЮ · 07.08.2027</p>
-    <div style="font-size:25px;margin-top:20px">♡</div>
-  </footer>
+ <!-- Завершение -->
+<footer class="wedding-footer">
+  <div class="footer-ornament">✧</div>
+  <h2>Артём & Виктория</h2>
+  <p>С ЛЮБОВЬЮ · 07.08.2027</p>
+  <div class="footer-heart">♡</div>
+</footer>
 
   <script>
     // Открытие приглашения
