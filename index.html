@@ -73,10 +73,15 @@
       visibility: hidden;
     }
 
-    .opening-inner {
-      max-width: 500px;
-      animation: appear 1.5s ease both;
-    }
+   .opening-inner {
+  max-width: 500px;
+  width: 100%;
+  padding: 45px 25px;
+  border: 1px solid #C3A77D;
+  outline: 1px solid rgba(195,167,125,.35);
+  outline-offset: 9px;
+  animation: appear 1.5s ease both;
+}
 
     .opening-label {
       letter-spacing: 4px;
@@ -96,17 +101,23 @@
       font-size: 13px;
     }
 
-    .open-button {
-      border: 1px solid var(--blue);
-      background: transparent;
-      color: var(--cream);
-      padding: 15px 32px;
-      border-radius: 40px;
-      font-family: inherit;
-      letter-spacing: 1px;
-      cursor: pointer;
-      transition: .3s;
-    }
+   .open-button {
+  border: 1px solid #C3A77D;
+  background: transparent;
+  color: #F4EFE8;
+  padding: 16px 35px;
+  border-radius: 40px;
+  font-family: inherit;
+  letter-spacing: 1.5px;
+  cursor: pointer;
+  transition: .3s ease;
+}
+
+.open-button:hover {
+  background: #C3A77D;
+  color: #49332E;
+  transform: translateY(-3px);
+}
 
     .open-button:hover {
       background: var(--blue);
