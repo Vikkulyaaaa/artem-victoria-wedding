@@ -200,6 +200,25 @@
       text-align: center;
     }
 
+    .section-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  max-width: 220px;
+  margin: 0 auto 30px;
+  color: #C3A77D;
+  font-size: 24px;
+}
+
+.section-divider::before,
+.section-divider::after {
+  content: "";
+  height: 1px;
+  width: 65px;
+  background: #C3A77D;
+}
+
     .section-inner {
       max-width: 850px;
       margin: auto;
@@ -668,6 +687,7 @@
       <div class="section-inner fade-in">
         <div class="section-label">Стиль нашего праздника</div>
         <h2>Дресс-код</h2>
+        <div class="section-divider">✧</div>
 
         <p class="intro-text">
           Дорогие гости! Будем рады, если вы поддержите
