@@ -456,20 +456,20 @@
   display: block !important;
   width: 110px !important;
   height: 110px !important;
+  min-width: 110px;
   min-height: 110px;
-  border-radius: 50%;
-  border: 4px solid #795642;
+  border-radius: 50% !important;
+  border: 4px solid #795642 !important;
   box-shadow: 0 3px 10px rgba(0, 0, 0, 0.12);
   box-sizing: border-box;
+  margin: 0 auto;
+  flex-shrink: 0;
 }
-
-
 
 .dresscode-color p {
   margin-top: 12px;
   font-size: 14px;
 }
-
 
 @media (max-width: 600px) {
   .dresscode-palette {
@@ -482,14 +482,14 @@
   .color-sample {
     width: 100px !important;
     height: 100px !important;
+    min-width: 100px;
     min-height: 100px;
-    margin: 0 auto;
   }
 }
-
-  </style>
+        
+</style>
 </head>
-
+  
 <body>
 
   <!-- Экран открытия -->
