@@ -158,12 +158,24 @@
 }
 
     .eyebrow {
-      text-transform: uppercase;
-      letter-spacing: 4px;
-      font-size: 10px;
-      color: var(--burgundy);
-      margin-bottom: 24px;
-    }
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  text-transform: uppercase;
+  letter-spacing: 4px;
+  font-size: 10px;
+  color: var(--burgundy);
+  margin-bottom: 24px;
+}
+
+.eyebrow::before,
+.eyebrow::after {
+  content: "";
+  width: 45px;
+  height: 1px;
+  background: #C3A77D;
+}
 
     .hero h1 {
       color: var(--burgundy);
