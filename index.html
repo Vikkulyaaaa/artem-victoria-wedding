@@ -460,15 +460,18 @@
 }
 
 
+
 .color-sample {
-  display: block;
-  width: 100%;
-  aspect-ratio: 1 / 1;
-  min-height: 80px;
+  display: block !important;
+  width: 110px !important;
+  height: 110px !important;
+  min-height: 110px;
   border-radius: 50%;
-  border: 3px solid #795642;
-  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+  border: 4px solid #795642;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.12);
+  box-sizing: border-box;
 }
+
 
 
 .dresscode-color p {
@@ -476,15 +479,20 @@
   font-size: 14px;
 }
 
+
 @media (max-width: 600px) {
   .dresscode-palette {
     grid-template-columns: repeat(2, 1fr);
     max-width: 300px;
     gap: 20px;
     padding: 18px;
-    .color-sample {
-  min-height: 100px;
-}
+  }
+
+  .color-sample {
+    width: 100px !important;
+    height: 100px !important;
+    min-height: 100px;
+    margin: 0 auto;
   }
 }
 
