@@ -433,35 +433,54 @@
         animation: none !important;
         transition: none !important;
      .dresscode-palette {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 18px;
-      max-width: 650px;
-      margin: 35px auto 0;
-    }
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+  max-width: 650px;
+  margin: 35px auto 0;
+  padding: 22px;
+  background: rgba(255, 255, 255, 0.35);
+  border-radius: 20px;
+}
 
-    .dresscode-color {
-      text-align: center;
-    }
+   
+.dresscode-palette {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+  max-width: 650px;
+  margin: 35px auto 0;
+  padding: 22px;
+  background: rgba(255, 255, 255, 0.35);
+  border-radius: 20px;
+}
 
-    .color-sample {
-      width: 100%;
-      aspect-ratio: 1;
-      border-radius: 50%;
-      border: 1px solid rgba(0,0,0,0.08);
-    }
+.dresscode-color {
+  text-align: center;
+}
 
-    .dresscode-color p {
-      margin-top: 12px;
-      font-size: 14px;
-    }
+.color-sample {
+  width: 100%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  border: 3px solid rgba(73, 51, 46, 0.35);
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
 
-    @media (max-width: 600px) {
-      .dresscode-palette {
-        grid-template-columns: repeat(2, 1fr);
-        max-width: 300px;
-      }
-    }
+.dresscode-color p {
+  margin-top: 12px;
+  font-size: 14px;
+}
+
+@media (max-width: 600px) {
+  .dresscode-palette {
+    grid-template-columns: repeat(2, 1fr);
+    max-width: 300px;
+    gap: 20px;
+    padding: 18px;
+  }
+}
+
   </style>
 </head>
 
