@@ -459,13 +459,17 @@
   text-align: center;
 }
 
+
 .color-sample {
+  display: block;
   width: 100%;
-  aspect-ratio: 1;
+  aspect-ratio: 1 / 1;
+  min-height: 80px;
   border-radius: 50%;
-  border: 3px solid rgba(73, 51, 46, 0.35);
+  border: 3px solid #795642;
   box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
 }
+
 
 .dresscode-color p {
   margin-top: 12px;
@@ -478,6 +482,9 @@
     max-width: 300px;
     gap: 20px;
     padding: 18px;
+    .color-sample {
+  min-height: 100px;
+}
   }
 }
 
