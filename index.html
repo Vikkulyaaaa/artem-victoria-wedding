@@ -927,9 +927,10 @@ isolation: isolate;
       });
     }, { threshold: 0.12 });
 
-    document.querySelectorAll('.fade-in').forEach(section => {
-      observer.observe(section);
-    });
+   document.querySelectorAll('.fade-in').forEach((section, index) => {
+  section.style.transitionDelay = `${index * 0.15}s`;
+  observer.observe(section);
+});
 
     // Кнопка анкеты пока временная
     document.getElementById('rsvpButton').addEventListener('click', (event) => {
